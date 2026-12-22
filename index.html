@@ -22,16 +22,19 @@
 <meta name="theme-color" content="#10223a">
 <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbx50ceOUexLrJwxBXTvOuK4RYP6ZxiDEVXXXPfLRe7JjWJmAbOqmGdsTH3hg2T0KffQ/exec">
 <style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#10223a;color:#fff;font:17px/1.5 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
-a{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:999px;background:#4fb3e8;color:#10223a;font-weight:700;text-decoration:none}
+html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#fff;font:15px -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.giro{width:34px;height:34px;border-radius:50%;border:3px solid rgba(79,179,232,.22);border-top-color:#4fb3e8;animation:g .8s linear infinite}
+@keyframes g{to{transform:rotate(360deg)}}
+a{color:#4fb3e8;text-decoration:none;opacity:0;visibility:hidden;animation:ver .3s 4s forwards}
+@keyframes ver{to{opacity:1;visibility:visible}}
+@media (prefers-color-scheme:dark){body{background:#1c2b3d}}
+@media (prefers-reduced-motion:reduce){.giro{animation-duration:2.4s}}
 </style>
 </head>
 <body>
-<div>
-  <div style="font-size:24px;font-weight:700">Fondo del edificio</div>
-  <div>Abriendo la caja…</div>
-  <a href="https://script.google.com/macros/s/AKfycbx50ceOUexLrJwxBXTvOuK4RYP6ZxiDEVXXXPfLRe7JjWJmAbOqmGdsTH3hg2T0KffQ/exec">Ver la caja</a>
-</div>
+<div class="giro" role="status" aria-label="Cargando"></div>
+<a href="https://script.google.com/macros/s/AKfycbx50ceOUexLrJwxBXTvOuK4RYP6ZxiDEVXXXPfLRe7JjWJmAbOqmGdsTH3hg2T0KffQ/exec">Abrir</a>
 <script>location.replace('https://script.google.com/macros/s/AKfycbx50ceOUexLrJwxBXTvOuK4RYP6ZxiDEVXXXPfLRe7JjWJmAbOqmGdsTH3hg2T0KffQ/exec');</script>
 </body>
 </html>
